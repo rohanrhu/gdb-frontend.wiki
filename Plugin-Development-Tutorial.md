@@ -11,7 +11,7 @@ disabled_plugins = [
 ]
 ```
 
-## Plugin FS Structure:
+## Plugin FS Structure
 GDBFrontend plugins are stored in `plugins/` directory in the GDBFrontend root.
 
 A typical plugin files look like this:
@@ -33,7 +33,7 @@ plugins/
 ```
 Plugins those are inside plugins directory will be loaded automatically.
 
-### Plugin Name Format:
+### Plugin Name Format
 * On File System: `hello` (`hello/` directory, `hello.py`)
 * Plugin Backend Class: `HelloPlugin`
 

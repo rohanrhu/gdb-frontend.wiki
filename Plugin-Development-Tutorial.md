@@ -121,6 +121,17 @@ def run(request, params):
     request.wfile.write(json.dumps(result_json).encode())
 ```
 
+## Plugin Objects
+Plugin objects are exists in `plugin.plugins` dict as `plugin.plugins["[plugin name]"] = plugin` and `plugin` is an instance of your plugin class that inherits `GDBFrontendPlugin`.
+
+### Plugin Object Attributes
+* `plugin.module`
+* `plugin.name`
+* `plugin.is_loaded`
+* `plugin.location`
+* `plugin.config`
+* `plugin.urls`
+
 ## Frontend
 Frontend files are stored in the `plugins/[plugin name]/frontend/` directory. There are three basic directory:
 ```

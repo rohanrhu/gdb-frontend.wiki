@@ -2,7 +2,7 @@
 GDBFrontend supports plugins. Plugin development includes a few simple steps. You can develop plugins easily with following the instructions.
 
 ## Example Plugin
-There are an example plugin (`hello`) in `plugins/hello`.
+There is an example plugin (`hello`) in `plugins/hello`.
 
 Enable it before start the tutorial: Go to `config.py` and comment the line `"hello"`:
 ```python

@@ -41,7 +41,7 @@ Plugins those are inside plugins directory will be loaded automatically.
 You can disable a plugin with adding plugin name to `config.disabled_plugins`.
 
 ## Plugin Load Order
-You can specify plugin load order with `config.plugin.order`. Plugins from `config.plugin_order` will be loaded in order, after that the rest will be loaded.
+You can specify plugin load order with `config.plugin_order`. Plugins from `config.plugin_order` will be loaded in order, after that the rest will be loaded.
 
 ## Plugin Files
 ### config.py

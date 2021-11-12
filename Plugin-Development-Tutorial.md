@@ -79,7 +79,7 @@ class HelloPlugin(plugin.GDBFrontendPlugin):
 ```
 
 ### urls.py
-Incldues URL definitions for GDBFrontend REST API. Plugins can define URLs and use them for communicating with each other.
+Includes URL definitions for GDBFrontend REST API. Plugins can define URLs and use them for communicating with each other.
 
 URLs must be defined in a python dict named as `urls` in the following format:
 ```python

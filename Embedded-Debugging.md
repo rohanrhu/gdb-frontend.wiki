@@ -17,6 +17,8 @@ cd gdb-11.1-build
 make
 ```
 
+As you see, you should pass your Python3 executable to configure script's `--with-python` paramter just like `--with-python=/usr/bin/python3`.
+
 ## Starting GDBFrontend with your GDB build
 
 After build is successful, you should can run GDBFrontend like this:

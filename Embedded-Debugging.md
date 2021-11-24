@@ -1,0 +1,1 @@
+Debugging embedded devices with GDBFrontend

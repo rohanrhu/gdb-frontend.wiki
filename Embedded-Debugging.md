@@ -1,4 +1,4 @@
-# How to build GDB for ARM debugging
+# How to build GDB for ARM debugging with embedded-Python3
 
 Sometimes, you could not find a GDB build for ARM target (`arm-none-eabi`) with Python3 support on GDB. In this situation you can quickly build your own GDB with Python3 support and `arm-none-eabi` target.
 

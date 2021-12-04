@@ -12,6 +12,8 @@ On Debian:
 sudo apt install python3-dbg
 ```
 
+I have no idea about other distros. Just search about **"Python debug symbols on DISTRO"**
+
 # Build your extension with debug symbols
 
 Just set `CFLAGS` environment variables:
@@ -20,7 +22,7 @@ Just set `CFLAGS` environment variables:
 CFLAGS="-O0 -g" python3 setup.py build
 ```
 
-I have no idea about other distros. Just search about **"Python debug symbols on DISTRO"**
+![](https://i.imgur.com/oUVbxtH.png)
 
 # Let's debug!
 

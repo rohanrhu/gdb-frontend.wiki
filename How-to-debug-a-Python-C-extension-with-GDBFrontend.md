@@ -52,15 +52,7 @@ chrome --app=http://127.0.0.1:5550/terminal/
 
 ![](https://i.imgur.com/Uvx2pWh.png)
 
-On this point we just need to add Python executable to GDB. Just enter this command to GDB:
-
-```
-file /usr/bin/python3
-```
-
-![](https://i.imgur.com/jQ2XVLl.png)
-
-This will load Python3 into GDB. After, we just need to add split the terminal and start a Python3 interpeter on the right side.
+We just need to add split the terminal and start a Python3 interpeter on the right side.
 
 ![](https://i.imgur.com/8Tk9Mau.png)
 

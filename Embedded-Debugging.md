@@ -5,6 +5,8 @@
 ## You may need some build-time dependencies
 I had to install `libgmp-dev` package for Debian. If you have some missing build dependencies, `configure` script will say the missing library, just find it in your package management system and install.
 
+**Please edit and update this article if you have an issue about build dependencies and you know how to install them.**
+
 ## Follow these steps
 
 ```bash

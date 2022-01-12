@@ -23,7 +23,7 @@ As you see, you should pass your Python3 executable to configure script's `--wit
 
 ## Starting GDBFrontend with your GDB build
 
-After build is successful, you should can run GDBFrontend like this:
+After build is successful, you should be able to run GDBFrontend like this:
 
 ```bash
 gdbfrontend -g $(realpath ~/gdb-11.1-build/gdb/gdb) -G --data-directory=$(realpath ~/gdb-11.1-build/gdb/data-directory/)

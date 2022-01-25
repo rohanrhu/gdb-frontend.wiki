@@ -3,7 +3,9 @@
 **GDBFrontend needs GDB-embedded Python3.** Sometimes, you could not find a GDB build for ARM target (`arm-none-eabi`) with Python3 support on GDB. In this situation you can quickly build your own GDB with Python3 support and `arm-none-eabi` target.
 
 ## You may need some build-time dependencies
-I had to install `libgmp-dev` package for Debian. If you have some missing build dependencies, `configure` script will say the missing library, just find it in your package management system and install.
+You must install GDB's build dependencies that are listed here: https://sourceware.org/gdb/onlinedocs/gdb/Requirements.html
+
+If you have some missing build dependencies, `configure` script will say the missing library, just find it in your package management system and install.
 
 **Please edit and update this article if you have an issue about build dependencies and you know how to install them.**
 

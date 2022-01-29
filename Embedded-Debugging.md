@@ -1,6 +1,6 @@
 # Using `build_gdb.sh` to build latest GDB for ARM target with embedded-Python3
 
-You can use `build_gdb.sh` to build your own GDB w/ Python3 support for ARM target. The script will also create a special command for using GDBFrontend on your own GDB build. (Like `gdbfrontend-gdb-11.1`.)
+You can use `build_gdb.sh` to build your own GDB w/ Python3 support for ARM target. The script will also create a special command for using GDBFrontend on your own GDB build. (Like `gdbfrontend-gdb-11.2`.)
 
 ```bash
 ./build_gdb.sh --target=arm-none-eabi
@@ -9,7 +9,7 @@ You can use `build_gdb.sh` to build your own GDB w/ Python3 support for ARM targ
 Now you can use `gdbfrontend-gdb-{version}` command. Just like:
 
 ```bash
-gdbfrontend-gdb-11.1
+gdbfrontend-gdb-11.2
 ```
 
 # or How to build GDB for ARM with embedded-Python3
